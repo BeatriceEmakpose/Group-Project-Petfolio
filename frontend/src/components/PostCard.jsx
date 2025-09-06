@@ -19,6 +19,15 @@ const PostCard = ({ post }) => {
             <span className="likes">🦴 {post.likes} treats </span>
         </div>
 
+        <div className="comments"> 
+            {post.comments?.map((comment) => (
+                <Comment key={comment.id} comment={comment} />
+
+            ))}
+
+        </div>
+       
+
         </div>
     );
 };
